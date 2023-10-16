@@ -7,7 +7,7 @@ This file lists all things that are needed to get the Bot up and running for dev
 ## Editor
 Whatever you like! 
 Make sure to not leak IDE specific files into the repo, and if you use something different from InteliJ you might have to figure out some things for yourself.
-Longform version [[here|#editor-1]].
+Longform version [here](#editor-1).
 ## Version Control
 Git and GitHub
 Take a look at our current branching strategy [[Dev Setup#Longform#Branching|here]]
