@@ -10,14 +10,14 @@ Make sure to not leak IDE specific files into the repo, and if you use something
 Longform version [here](#editor-1).
 ## Version Control
 Git and GitHub
-Take a look at our current branching strategy [[Dev Setup#Longform#Branching|here]]
+Take a look at our current branching strategy [here](#branching)
 ## DB
 An SQL Database, MariaDB recommended.
-MariaDB docker compose in [[Dev Setup#Longform#DB|long form section]].
+MariaDB docker compose in [long form section](#db-1).
 If you use something different from MariaDB you need to update `spring.datasource.driver-class-name` and `spring.jpa.database-platform` in application.properties
 ## Docker
 Not strictly necessary for development, but strongly encouraged because Docker will be the first targeted release platform. 
-Docker Setup in [[Dev Setup#Longform#Docker|long from section]].
+Docker Setup in [long from section](#docker-1).
 ## Config/Credentials
 - Entrypoint: `main.Application`
 - Java: `Java 17 SDK`
@@ -30,7 +30,7 @@ Docker Setup in [[Dev Setup#Longform#Docker|long from section]].
 | db_pass | primary database password |
 | db_user | database user with permissions for the schema |
 | db_url | URL to DB: `[IP]:[PORT]/[schemaName]`
-| twitchApp_ID | Twitch App Client-ID | [dev.twitch.tv](https://dev.twitch.tv) [[Dev Setup#Longform#Credentials#Twitch App|Twitch App]] 
+| twitchApp_ID | Twitch App Client-ID | [dev.twitch.tv](https://dev.twitch.tv) [Twitch App](#twitch-app) 
 | twitchApp_Secret | Twitch App Client-Secret | [dev.twitch.tv](https://dev.twitch.tv) 
 | tipeee_apiKey | Optional. TipeeeStream API Key. No way to get this key yet. 
 
