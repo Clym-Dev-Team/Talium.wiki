@@ -10,5 +10,5 @@ This structure should not be changed without consulting team first.
 			`YOUR_MODULE_NAME` - your custom Modules, a Module is a collection of Hooks; name can be freely chosen
 				`YOUR_HOOKS.java` - name can be freely chosen
 		`system` - core system files needed for running the Bot, like Hook and Subscriber Runner
-	`ressources` - Spring Boot ressources, mainly configs
+	`ressources` - Spring Boot resources, mainly configs
 	`test` - test root, should mirror structure of main dir
