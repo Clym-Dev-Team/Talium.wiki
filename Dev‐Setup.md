@@ -32,7 +32,8 @@ Docker Setup in [long from section](#docker-1).
 | db_url | URL to DB: `[IP]:[PORT]/[schemaName]`
 | twitchApp_ID | Twitch App Client-ID | [dev.twitch.tv](https://dev.twitch.tv) [Twitch App](#twitch-app) 
 | twitchApp_Secret | Twitch App Client-Secret | [dev.twitch.tv](https://dev.twitch.tv) 
-| tipeee_apiKey | Optional. TipeeeStream API Key. No way to get this key yet. 
+| tipeee_apiKey | Optional. TipeeeStream API Key. No way to get this key yet. Leave Empty (""), to avoid Spring Errors
+| tipeee_channel | Twitch Channel Tipeee should subscribe to | |
 
 # Longform
 ## Editor 
