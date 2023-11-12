@@ -7,5 +7,5 @@ The Interface consists of a check Method that is called after all Inputs have be
 If the check returned true, the input is started afterwards via the `run()` Method, this Method already runs in a new Thread, so it is not necessary to create a new Thread in this Method. 
 When the Bot is shutdown the `shutdown()` Method is called on all Inputs, this Method should shut down the Input safely, save all necessary data to the database for persistence, and if you have created additional threads, you have to stop them yourself. The first Thread, the one that is created by calling the `run()` Method is disbanded after the `run()` Method runs to completion and returns.  
 
-# Extending current Inputs
+# Extending the current Input System
 The Input system could be extended; mainly through a name change, rather than any technical changes, because it is already possible; to be more general subroutines instead of being just for inputting events. Then you would have Hooks and Subscriber for running Methods on Commands, and Events, and Subroutines for having a Thread in the background. You could use this to implement stuff like timer yourself using Subroutines instead of having to build it right into the core of the Bot. 
