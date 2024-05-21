@@ -14,3 +14,5 @@ src
   ressources - Spring Boot resources, mainly configs
   test - test root, should mirror structure of main dir
 ```
+
+The `systems` folder contains all the basic stuff to keep the bot running, it is in some sense the framework for the rest of the Bot. This includes the Subscriber and Hook Runner, Hook Parser, Event-, Inputsystem and start & shutdown logic. 
