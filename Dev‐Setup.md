@@ -28,6 +28,7 @@ To install docker, follow the official installation guide for your OS:
 | twitchApp_Secret | Twitch App Client-Secret                                                                             | [dev.twitch.tv](https://dev.twitch.tv)                                                         |
 | tipeee_apiKey    | Optional. TipeeeStream API Key. No way to get this key yet. Leave Empty (""), to avoid Spring Errors |                                                                                                |
 | tipeee_channel   | Twitch Channel Tipeee should subscribe to                                                            |                                                                                                |
+| cors             | CORS URL/Pattern, for dev set to `*`                                                                 |                                                                                                |
 ## Branching Strategy
 One Main/master branch with feature branches for each pull request.
 The Bot should be working after every merged pull request. Some special exceptions do exist, but nothing concretely defined, just ask if you think it is nessesary.
