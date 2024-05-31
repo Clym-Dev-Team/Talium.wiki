@@ -2,4 +2,5 @@ The Idea of this Bot is to be able to rapidly and easily add new features withou
 # How to use [NAME] 
 
 # How to contribute 
-[Dev‐Setup](Dev‐Setup.md)
+If you want to contribute the best way is to get into contact with [Orciument](https://github.com/Orciument). 
+What you need to start developing on the bot is described in: [Dev‐Setup](Dev‐Setup.md)
