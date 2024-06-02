@@ -4,7 +4,7 @@ The System consists of two main parts, one for getting and working with external
 
 > [!NOTE]
 > This is only brief overview, for more information read their respective pages
-> - [Subscriber](Subscriber)
+> - [Publish & Subscribe to Events](Publish%20&%20Subscribe%20to%20Events.md)
 > - [Inputs (API Endpoints)](Inputs%20(API%20Endpoints))
 > - [Hooks](Hooks)
 

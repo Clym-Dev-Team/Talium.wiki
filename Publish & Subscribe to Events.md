@@ -14,4 +14,4 @@ Otherwise you can do almost all you want with these Events, but here is some add
 - you can freely choose the name of the Subscriber function, but it is advised that you choose a name that is specific and deskriptiv enough that you can guess what the purpose of this Hook is, and which one it is; because it will make debugging easier
 - A Subscriber does not consume its event, each Subscriber gets a Copy of this Event (if there are multiple Subscriber for a single Event they are alle run sequentially from the same Thread, the order is random)
 # Dispatching a Event
-Events are dispatched via a call of the `EventDispatcher.dispatch(Object event)` Method. This Method is static and can be called from everywhere, it will create a new Thread and run all Hooks for this Event in this Thread. 
+Events are dispatched via a call of the `EventDispatcher.dispatch(Object event)` Method. This Method is static and can be called from everywhere, it all Subscribers to this event will be run in a separate Thread. 

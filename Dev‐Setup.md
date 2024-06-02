@@ -30,7 +30,7 @@ To install docker, follow the official installation guide for your OS:
 | tipeee_channel   | Twitch Channel Tipeee should subscribe to                                                            |                                                                                                |
 | cors             | CORS URL/Pattern, for dev set to `*`                                                                 |                                                                                                |
 ## Branching Strategy
-One Main/master branch with feature branches for each pull request.
-The Bot should be working after every merged pull request. Some special exceptions do exist, but nothing concretely defined, just ask if you think it is nessesary.
-Pull requests are to be rebased, not merged. No commits should be done directly to main
-Releases/Deployments are done from main/master branch via a GitHub release and tag. A special branch may be created for the release if other changes would be conflicting with the target release schedule.
+- One Main/master branch with feature branches for each pull request.
+- Pull requests are to be rebased, not merged. No commits should be done directly to main
+- should be working after every merged pull request. Some special exceptions do exist, but nothing concretely defined, just ask if you think it is nessesary.
+- Releases/Deployments are done from main/master branch via a GitHub release and tag. A special branch may be created for the release if other changes would be conflicting with the target release schedule.
