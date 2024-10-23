@@ -11,6 +11,7 @@
 	- [OauthEndpoint](OauthEndpoint)
 	- [System Interfaces](System%20Interfaces)
 	- [ResetableCache](ResetableCache)
+	- [String Templates](String%20Templates)
 - Guides
 	- [Example Compose](Example%20Compose.md)
 	- [Creating a Twitch App](Creating%20a%20Twitch%20App.md)
