@@ -13,7 +13,7 @@ Must have features so replace the phantombot for us.
 	- complete deletion should be almost impossible, only archiving
 	- no full reset button for giveaways (that resets all values to the default and deletes the tickets)
 	- a refund all button. 
-	- confirmation and a scheme to automatically adjust the amoubt tickets of users if the ticket cost is changed -> [Possible Schemes](#Discussion%20of%20possible%20reactions%20to%20ticket%20cost%20change%20in%20giveaways)
+	- confirmation and a scheme to automatically adjust the amoubt tickets of users if the ticket cost is changed -> [Possible Schemes](#Discussion-of-possible-reactions-to-ticket-cost-change-in-giveaways)
 	- no technically difference between raffles and ticket raffles (just a ticket limit of 1)
 - Alerts
 - Coins & Watchtime
@@ -21,7 +21,7 @@ Must have features so replace the phantombot for us.
 - HealthManager
 - OauthManager
 - WebConsole
-- Account Managment
+- Account management
 # Possible Feature Ideas
 The ideas in this list are not equally likely to be implemented and are at different stages of proposal. There order on this list does not indicate anything.
 - RSS Feeds
@@ -71,7 +71,7 @@ Diskussion of possible schemes to handle changes in the ticket price.
 - round normal (round up at > .5)
 - round up
 - round down
-> Rounding up at any point would create he same problems as with the [above proposal](#try%20to%20automatically%20buy%20the%20same%20amount%20of%20tickets%20as%20the%20user%20had%20before), but to a lesser degree. 
+> Rounding up at any point would create he same problems as with the [above proposal](#try-to-automatically-buy-the-same-amount-of-tickets-as-the-user-had-before), but to a lesser degree. 
 > The advantage of this option is also that the Distribution of chances between the users would be kept the same (besides the normal rounding option, because the different amounts of invested coins would change if we round up or down).
 > The disadvantage of this option is that the users would then have different amount of tickets than they bought bevor. This could be confusing for new users or if the user wasn't aware that the increase is happening, this could be because they just bought the tickets and didn't notice, or that they were away while the increase was happening.
 ###  prompt the user as to what to do (not practically)
@@ -82,4 +82,4 @@ Diskussion of possible schemes to handle changes in the ticket price.
 > 	- twitch pn's will likely not be possible for rate limiting reasons from twitch. At least not if the cost is changed frequently, so this would need a contingency plan. Many users also don't notice pn's or have them turned of
 > 	- giveaway website: many users will not notice the change without a push notification of some kind, newer users also will not know the site
 > 	- emails are impractically slow, and even less users would notice them. This option could also only work for winners of past giveaways (if we decide to save there emails)
-> 1. this would need a contingency for when user doesn't respond. This would likely be one of the discussed options. So this option would not fully solve this problem
+> 2. this would need a contingency for when user doesn't respond. This would likely be one of the discussed options. So this option would not fully solve this problem
