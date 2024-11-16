@@ -1,35 +1,35 @@
 [Home](meta/Home.md)
 
-[Dev‐Setup](meta/Dev‐Setup.md)
+[Dev‐Setup](meta.dev‐setup)
 
-[Concept](meta/Concept.md)
+[Concept](meta.concept)
 
-[Folder-structure](meta/Folder-structure.md)
+[Folder-structure](meta.folder-structure)
 
-[Feature List](meta/Features.md)
+[Feature List](meta.features)
 
 # Enduser-Features
-[Commands](Commands.md)
+[Commands](commands)
 
 # Internal System Components
-[Authentication](internal/Authentication.md)
+[Authentication](internal.authentication)
 
-[Inputs](internal/Inputs.md)
+[Inputs](internal.inputs)
 
-[Publish & Subscribe to Events](internal/Publish%20&%20Subscribe%20to%20Events.md)
+[Publish & Subscribe to Events](internal.eventBus)
 
-[OauthEndpoint](internal/OauthEndpoint.md)
+[OauthEndpoint](internal.oauthEndpoint)
 
-[System Interfaces](internal/System%20Interfaces.md)
+[System Interfaces](internal.systemInterfaces)
 
-[ResetableCache](internal/ResetableCache.md)
+[ResetableCache](internal.resetablecache)
 
-[String Templates](internal/String%20Templates.md)
+[String Templates](internal.stringTemplates)
 
 [Out(-put) Api]()
 
 # External API Connectors
-[TipeeeStream](TipeeeStreamInput.md)
+[TipeeeStream](tipeeeStreamInput)
 
 # Guides
-[Creating a Twitch App](guides/Creating%20a%20Twitch%20App.md)
+[Creating a Twitch App](guides.createTwitchApp)
