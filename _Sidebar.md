@@ -18,7 +18,7 @@
 
 [Publish & Subscribe to Events](internal.eventBus)
 
-[OauthEndpoint](internal.oauthEndpoint)
+[OauthEndpoint](internal.oauth)
 
 [System Interfaces](internal.systemInterfaces)
 
