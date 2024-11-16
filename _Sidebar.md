@@ -1,4 +1,4 @@
-[Home](meta/Home.md)
+[Home](home)
 
 [Dev‐Setup](meta.dev‐setup)
 
