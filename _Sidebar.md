@@ -28,6 +28,8 @@
 
 [Out(-put) Api]()
 
+[Health](internal.health)
+
 # External API Connectors
 [TipeeeStream](tipeeeStreamInput)
 
