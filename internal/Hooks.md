@@ -6,7 +6,7 @@ It can take Strings as arguments from strings in the Command, or other nested Ho
 This can be used put dynamic values into the Command that are calculated at runtime, like a giveaway winner, or the local time. The Hooks output value is then used to replace the call to the Hook in the Command. 
 # Registering Hooks
 Hooks are simple Methods that are registered by annotating them with the `@Hook` annotation, in the `modules` directory in a directory and filename of your choosing.
-For more information see -> [Folder-structure](Folder-structure.md)
+For more information see -> [Folder-structure](../meta/Folder-structure.md)
 ## Conditions for valid Hooks
 For a Hook to be considered valid, and able to be executed the Hook functions needs to be: 
 - static 

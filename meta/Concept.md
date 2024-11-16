@@ -1,5 +1,6 @@
 >[!WARNING]
 > This page is very outdated and is missing critical information. Take everything on here with a grain of salt.
+> This page should be turned into a high level system design overview
 
 The Idea of this Bot is to be able to rapidly and easily add new features without impacting the rest of the system. This often boils down to getting events from other sources, like Twitch, a donation Service, or something else; and executing something when a command is triggered, that will then be printed out in the command. That's why we focused on making these two things easy and decoupled from the rest of the system.
 
