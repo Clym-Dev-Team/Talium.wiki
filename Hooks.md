@@ -1,3 +1,6 @@
+>[!WARNING]
+> Hooks are a deprecated (and removed) feature, they have been replaced with [String Template](String%20Templates)
+
 A Hook is a Method that can be called form within a [Command](Command) that can inject text into the Command. 
 It can take Strings as arguments from strings in the Command, or other nested Hooks in this Command, and outputs a String that is placed into the Command.
 This can be used put dynamic values into the Command that are calculated at runtime, like a giveaway winner, or the local time. The Hooks output value is then used to replace the call to the Hook in the Command. 

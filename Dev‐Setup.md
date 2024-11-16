@@ -11,7 +11,7 @@ To install docker, follow the official installation guide for your OS:
  - [Linux](https://docs.docker.com/desktop/install/linux-install/)
 
 > [!WARNING]
-> Make sure virtualisation is enabled in the bios
+> Make sure virtualization is enabled in the bios
 > And make sure to read the official documentation closely
 
 # DB
@@ -36,9 +36,3 @@ Then run the bot backend with the correct spring profile selected.
 - create `.env.production` with the client id, and overwrite any urls, if needed for your environment
 - `npm run` for dev
 - `npm build` && `npm preview` for prod/release version
-
-## Branching Strategy
-- One Main/master branch with feature branches for each pull request.
-- Pull requests are to be rebased, not merged. No commits should be done directly to main
-- should be working after every merged pull request. Some special exceptions do exist, but nothing concretely defined, just ask if you think it is necessary.
-- Releases/Deployments are done from main/master branch via a GitHub release and tag. A special branch may be created for the release if other changes would be conflicting with the target release schedule.

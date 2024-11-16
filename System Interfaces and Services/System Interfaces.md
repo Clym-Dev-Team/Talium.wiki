@@ -1,3 +1,6 @@
+>[!WARNING]
+> This page is very outdated and is missing critical information. Take everything on here with a grain of salt.
+
 System Interfaces are a group of interfaces that are used to interface with the Core Systems/Framework of the Bot. 
 They are intended to be used to tightly integrate a module with the Bot while retaining the independence of the module so that it can be removed at any time, without breaking other code. These interfaces also help adding complicated or quality of live features to a module which would otherwise not get these Features because of the development Time, or complexity. 
 

@@ -1,3 +1,6 @@
+>[!WARNING]
+> This page is very outdated and is missing critical information. Take everything on here with a grain of salt.
+
 This is our current directory structure and what each directory is for. 
 This structure should not be changed without consulting the team first. 
 - `src`

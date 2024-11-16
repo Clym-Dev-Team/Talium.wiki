@@ -84,6 +84,7 @@ The ideas in this list are not equally likely to be implemented and are at diffe
 	- can pause the timer
 	- is better than the tipeee one
 - Wörterbuch, user created sets of text strings. In a template a set can be specified and a random string from the set is returned and put into the string. (same as !info using readFileRand but with a ui and not a file on a remote server) 
+- display die percentage of non-sub users (to help in deciding if to start an ad)
 
 
 ## Discussion of possible reactions to ticket cost change in giveaways
