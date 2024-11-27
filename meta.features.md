@@ -42,6 +42,7 @@ The ideas in this list are not equally likely to be implemented and are at diffe
 	- a messages are persisted ourself, with timestamp, name, userId, message, and user color
 	- a search box lets the user jump to a specific date, filter by message text and user name, and user ID
 	- some other mechanism needs to be provided to display all all usernames that a user (user id) had (in our chat)
+        - view last time someone was in the chat (for when we need to contact someone because of a GW)
 - event Simulator
 	- a system to simulate events from external sources like tipeee 
 	- these events would need to be marked as fake in some way, they should propagate through the system as normal (including sending messages to dc and twitch), just not be persisted and send to external consumers (like a rss feed). 
