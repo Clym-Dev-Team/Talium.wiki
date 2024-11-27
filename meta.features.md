@@ -63,6 +63,9 @@ The ideas in this list are not equally likely to be implemented and are at diffe
 - Donation Goals
 	A panel to manage active (and paused) donation goals
 	A Command to display the status of the current goal, a extension to the allert to display the goal status
+- usage information for patterns (not commands, but patterns specifically) 
+	Show how often a commands was used over the last X streams (and maybe in total)
+	so that we can remove patterns that just aren't used (maybe display a list of the least used once?)
 - Auto deleting vip overridden messages in emote only (vips can normally send non emote messages in emote only)
 	- Option to rebuild emote only completely so that it allows FFZ and 7tv emotes. Readability for normal users would suffer
 - giveaway item Management system
