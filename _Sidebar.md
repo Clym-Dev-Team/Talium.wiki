@@ -11,6 +11,8 @@
 # Enduser-Features
 [Commands](commands)
 
+[Coins & Watchtime](watchtime)
+
 # Internal System Components
 [Authentication](internal.authentication)
 
