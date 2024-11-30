@@ -50,6 +50,7 @@ Currently, there should not be a requirement for the user to add a reason when r
 
 //TODO this needs to be in the logs
 
+## Manually trigger a winner announcement
 ## Comment on a winner
 Used to write down miscellaneous information like the chosen colour when selecting out of multiple versions
 When hovering a winner, a textbox with should appear on the right side of the row. This textbox can be used to write a short notice. A Save Button right next to the Input box can be used to save the text. 
