@@ -17,15 +17,24 @@ The form should have the following fields:
 - Allow redraw (boolean which changes if a user that is already in the winners list can be drawn again)
 - Announce winner in chat (boolean which changes if we sent a message announcing the winner publicly in twitch chat)
 
-
 ## Create giveaway from a template
 Creating a Giveaway from a template should use the same ui as creating a blank giveaway.
-All Values listed in the creating a blank giveaway need to be used as the default when filling in the creation form.
+All values listed in the creating a blank giveaway need to be used as the default when filling in the creation form.
 The only exceptions are the Auto-start/close Timers. The template values exist as X minute Offset (Or 0 as null/no timer) 
 This relative time needs to be combined with the current time to make it an absolute Hour:minute stamp and then used as a default form value for the giveaway
 
 ## Open a Giveaway
+In the Giveaway window, you can open a closed or just created giveaway by clicking the "Start Now" Button.
+This enables the command and allows users to enter the giveaway.
+
 ## Open a giveaway automatically at a later time
+In the Giveaway window, you can open a closed or just created giveaway by setting a autostart time and saving the giveaway as normal.
+If the specified time is reached, the giveaway and command are enabled to allow users to enter the giveaway.
+The autostart time can be removed and consists of an Hour and Minute. This means that the furtherest possible value is nearly 24 Hours in the future. 
+
+When the timer run out, the timer field value needs to be automatically cleared to stop the timer from looping infinitely.
+
+//TODO how do we exactly internally set the timer
 ## Join A Giveaway
 ## Draw one user
 ## Redraw
