@@ -3,7 +3,27 @@ The integrated timers, giveaway policies, and features for the public websites a
 
 # Actions:
 ## Create a blank Giveaway with the Panel
+In the Giveaway List there needs to be a button to create a new blank Giveaway.
+
+This should open in a sheet.
+The form should have the following fields:
+- Command Pattern (of the automatically generated command that should be used to enter the giveaway)
+- A Giveaway name (this is freeform text used to find the Command again, will maybe be displayed to the user, can be duplicate)
+- Notes (freeform text used for internal purposes. textbox should have enough height for around 500 chars)
+- Autostart Timer (Hour and Minute, at which to automatically open the giveaway. This explicitly can be null/empty. Popup Interface only needs to select in 5 minute steps. Popup Interface need explicit button to clear value)
+- Autoclose Timer (Hour and Minute, at which to automatically close the giveaway. Same specs as with the Autostart Timer)
+- Ticket cost (cost in coins of each ticket)
+- max tickets (max tickets a user can buy)
+- Allow redraw (boolean which changes if a user that is already in the winners list can be drawn again)
+- Announce winner in chat (boolean which changes if we sent a message announcing the winner publicly in twitch chat)
+
+
 ## Create giveaway from a template
+Creating a Giveaway from a template should use the same ui as creating a blank giveaway.
+All Values listed in the creating a blank giveaway need to be used as the default when filling in the creation form.
+The only exceptions are the Auto-start/close Timers. The template values exist as X minute Offset (Or 0 as null/no timer) 
+This relative time needs to be combined with the current time to make it an absolute Hour:minute stamp and then used as a default form value for the giveaway
+
 ## Open a Giveaway
 ## Open a giveaway automatically at a later time
 ## Join A Giveaway
@@ -34,6 +54,8 @@ Pressing enter should also save the change
 ## Archive a giveaway
 ## Reopen an closed Giveaway
 ## Edit a Giveaway
+This Edit Page should generally be split into 3 columns, and have a thick colour coded border (in relation to the GW status) around the entire form
+
 ### Change ticket cost
 ### Reduce maximum tickets
 ## Edit a giveaway template
