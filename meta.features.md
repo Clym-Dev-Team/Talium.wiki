@@ -90,7 +90,7 @@ The ideas in this list are not equally likely to be implemented and are at diffe
 - Wörterbuch, user created sets of text strings. In a template a set can be specified and a random string from the set is returned and put into the string. (same as !info using readFileRand but with a ui and not a file on a remote server) 
 - display die percentage of non-sub users (to help in deciding if to start an ad)
 - (if support in FFZis added) receiving commands, from mods, per whisper. This would allow mods to buttons with FFZ and trigger moderation actions in the bot, as an authenticated user, without sending a public message in the chat. Essentially this would be a integration into the default twitch ui
-
+- donation wall, aggregates the donations in a specific timeframe in a timestable maner, and highlights the differences between write-down sessions
 
 ## Discussion of possible reactions to ticket cost change in giveaways
 Diskussion of possible schemes to handle changes in the ticket price.
