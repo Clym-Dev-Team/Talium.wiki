@@ -93,6 +93,7 @@ The ideas in this list are not equally likely to be implemented and are at diffe
 - (if support in FFZis added) receiving commands, from mods, per whisper. This would allow mods to buttons with FFZ and trigger moderation actions in the bot, as an authenticated user, without sending a public message in the chat. Essentially this would be a integration into the default twitch ui
 - donation wall, aggregates the donations in a specific timeframe in a timestable maner, and highlights the differences between write-down sessions
 - kickstarter alerts, sends chat alerts if the kickstarter campagne reaches a goal/stretchgoal, make a big jump in money pledged, or reaches some % of funding. Updates (Text Posts) from the creators would explicitly not be send as an alert
+- User specified styles for the panel ui (saving and loading their custom css from the database)
 
 ## Discussion of possible reactions to ticket cost change in giveaways
 Diskussion of possible schemes to handle changes in the ticket price.
