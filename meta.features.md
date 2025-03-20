@@ -78,6 +78,7 @@ The ideas in this list are not equally likely to be implemented and are at diffe
 	- (email) notifications to the viewer about the status
 - custom poll overlay for the streamer (as obs browser source)
 - replacing some/all of the tipeeeStream overlay, with animated alerts and sound on alert
+- custom chat overlay that displays ffz emotes (and with all the badged shown or hidden as we want)
 - Ausfakk (canceled stream) calendar
 	- with stated reasons, more infos, and as automated as possible 
 	- maybe community support is needed to create these events from discord/whatsapp messages
